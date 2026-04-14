@@ -80,9 +80,9 @@ export default function ContactScene() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
           >
-            LET&apos;S BUILD
+            INITIALIZE
             <br />
-            <span className="text-accent">SOMETHING.</span>
+            <span className="text-accent">PARTNERSHIP.</span>
           </motion.h2>
 
           <motion.p
@@ -91,9 +91,8 @@ export default function ContactScene() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            Have a project in mind, a technical challenge worth solving, or just
-            want to talk architecture? I&apos;m always interested in work that
-            pushes what&apos;s possible.
+            Currently accepting inquiries for high-stakes freelance projects,
+            systems architecture consulting, and product engineering roles.
           </motion.p>
 
           <motion.div
@@ -102,31 +101,24 @@ export default function ContactScene() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.35 }}
           >
+            <p className="text-muted-foreground">Communication Protocol</p>
             <a
-              href="mailto:hello@example.com"
+              href="mailto:huseynov.subhan2022@gmail.com"
               className="text-muted-foreground hover:text-accent transition-colors duration-200"
               data-cursor="MAIL"
             >
-              hello@example.com
+              huseynov.subhan2022@gmail.com
             </a>
             <a
-              href="https://github.com/username"
+              href="https://github.com/sonatadev"
               target="_blank"
               rel="noreferrer"
               className="text-muted-foreground hover:text-accent transition-colors duration-200"
               data-cursor="OPEN"
             >
-              github.com/username
+              github.com/sonatadev
             </a>
-            <a
-              href="https://linkedin.com/in/username"
-              target="_blank"
-              rel="noreferrer"
-              className="text-muted-foreground hover:text-accent transition-colors duration-200"
-              data-cursor="OPEN"
-            >
-              linkedin.com/in/username
-            </a>
+            <p className="text-muted-foreground">+994 70 636 26 27</p>
           </motion.div>
         </div>
 
@@ -190,7 +182,7 @@ export default function ContactScene() {
                 />
               </Field>
 
-              <Field label="Email" icon={Mail}>
+              <Field label="Communication Protocol" icon={Mail}>
                 <input
                   type="email"
                   value={form.email}
@@ -233,7 +225,7 @@ export default function ContactScene() {
                 ) : (
                   <>
                     <Send className="w-4 h-4" />
-                    Send Message
+                    EXECUTE_COMMUNICATION
                   </>
                 )}
               </motion.button>

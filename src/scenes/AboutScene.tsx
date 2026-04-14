@@ -100,7 +100,7 @@ export default function AboutScene(props: any) {
             animate="visible"
             className="font-mono text-accent text-xs tracking-widest uppercase"
           >
-            [01] The Architecture
+            [01] Subhan // SonataDev
           </motion.div>
 
           <motion.h2
@@ -111,8 +111,7 @@ export default function AboutScene(props: any) {
             className="text-4xl md:text-6xl font-bold tracking-tight leading-[1.05]"
             data-cursor="READ"
           >
-            SYSTEMS BUILT FOR <br />
-            <span className="text-muted-foreground">SCALE & SOUL.</span>
+            SUBHAN // SONATADEV
           </motion.h2>
 
           <motion.div
@@ -123,13 +122,17 @@ export default function AboutScene(props: any) {
             className="space-y-4 text-muted-foreground leading-relaxed"
           >
             <p>
-              I don&apos;t just write code. I architect resilient systems that
-              scale elegantly while delivering uncompromising user experiences.
+              I bridge the gap between high-fidelity visual design and
+              deep-system architecture. With nearly a decade of experience, I
+              specialize in Next.js environments where performance is the
+              primary feature.
             </p>
             <p>
-              Deep expertise in React paradigms, server-side rendering, and
-              cloud-native infrastructure — bridging heavy-lifting backend logic
-              with fluid frontend craft.
+              My approach treats frontend development as a rigorous engineering
+              discipline. Whether it&apos;s orchestrating complex React patterns
+              or deploying containerized micro-frontends, my focus is on
+              building scalable, production-grade systems that maintain 60fps
+              fluidity under extreme data loads.
             </p>
           </motion.div>
 

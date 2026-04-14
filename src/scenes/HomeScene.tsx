@@ -35,7 +35,7 @@ export default function HomeScene() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, ease: [0.25, 1, 0.5, 1], delay: 0.1 }}
           >
-            ENGINEER
+            PRECISION
           </motion.h1>
         </div>
 
@@ -47,7 +47,7 @@ export default function HomeScene() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, ease: [0.25, 1, 0.5, 1], delay: 0.22 }}
           >
-            PRECISION
+            ENGINEER
           </motion.h1>
         </div>
 
@@ -64,13 +64,13 @@ export default function HomeScene() {
               transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
             />
             <span className="font-mono text-accent tracking-widest text-[0.65rem] sm:text-xs uppercase">
-              Senior Next.js Developer
+              SonataDev • High-Throughput Web Systems
             </span>
           </div>
           <p className="font-mono text-xs sm:text-sm text-muted-foreground leading-relaxed">
-            Operating at the intersection of deep engineering architecture and
-            uncompromising artistic direction. Building robust, scalable systems
-            that feel alive.
+            Architecting high-throughput web systems where cinematic motion meets
+            sub-millisecond latency. I build digital infrastructure for products
+            that cannot afford to lag.
           </p>
         </motion.div>
       </div>

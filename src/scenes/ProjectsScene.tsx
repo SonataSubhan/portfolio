@@ -179,10 +179,10 @@ export default function ProjectsScene() {
           {/* Section label */}
           <div className="font-mono text-xs tracking-widest uppercase flex items-center gap-3">
             <span style={{ color: `hsl(${project.accent})` }}>
-              [02] Selected Works
+              [02] Case Logs
             </span>
             <span className="text-muted-foreground">
-              — {currentIndex + 1}/{PROJECTS.length}
+              — Case Logs {currentIndex + 1}/{PROJECTS.length}
             </span>
           </div>
 
@@ -253,7 +253,7 @@ export default function ProjectsScene() {
                   className="flex items-center gap-2 text-sm font-mono text-muted-foreground hover:text-foreground transition-colors"
                   data-cursor="CODE"
                 >
-                  <Github className="w-4 h-4" /> SOURCE
+                  <Github className="w-4 h-4" /> INSPECT REGISTRY
                 </motion.button>
                 <motion.button
                   whileHover={{ scale: 1.05, x: 4 }}
@@ -261,7 +261,7 @@ export default function ProjectsScene() {
                   className="flex items-center gap-2 text-sm font-mono text-muted-foreground hover:text-foreground transition-colors"
                   data-cursor="OPEN"
                 >
-                  <ExternalLink className="w-4 h-4" /> LIVE DEPLOY
+                  <ExternalLink className="w-4 h-4" /> VIEW INSTANCE
                 </motion.button>
               </div>
             </motion.div>
